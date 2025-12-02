@@ -1,0 +1,104 @@
+* {
+color: #E6C3FF;
+}
+
+
+.header p {
+font-size: 14px;
+opacity: 0.7;
+}
+
+
+/* --- WEAPON CARDS --- */
+.weapon-container {
+width: 90%;
+margin: auto;
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+}
+
+
+.weapon-card {
+width: 260px;
+padding: 20px;
+border-radius: 15px;
+background: #05050A;
+border: 2px solid rgba(191, 64, 255, 0.2);
+box-shadow: 0 0 25px rgba(191, 64, 255, 0.4);
+backdrop-filter: blur(4px);
+transition: 0.3s ease;
+position: relative;
+overflow: hidden;
+}
+
+
+.weapon-card:hover {
+transform: scale(1.03);
+box-shadow: 0 0 50px rgba(191, 64, 255, 0.7);
+}
+
+
+/* Weapon title */
+.weapon-title {
+font-size: 20px;
+margin-bottom: 10px;
+color: #E6C3FF;
+text-shadow: 0 0 10px #BF40FF;
+}
+
+
+/* --- GLOWING CHECKBOXES --- */
+.camo-check {
+display: flex;
+align-items: center;
+gap: 10px;
+margin: 8px 0;
+}
+
+
+.camo-check input {
+width: 18px;
+height: 18px;
+accent-color: #BF40FF;
+filter: drop-shadow(0 0 5px #BF40FF);
+}
+
+
+.camo-check label {
+font-size: 14px;
+color: #D0B6FF;
+}
+
+
+/* --- PROGRESS BAR --- */
+.progress-wrapper {
+margin-top: 15px;
+}
+
+
+.progress-bar {
+width: 100%;
+height: 10px;
+background: #1A1A1A;
+border-radius: 8px;
+overflow: hidden;
+}
+
+
+.progress-fill {
+height: 100%;
+width: 0%;
+border-radius: 8px;
+background: linear-gradient(90deg, #4B0082, #8A2BE2, #BF40FF);
+box-shadow: 0 0 20px #BF40FF;
+animation: pulse 3s infinite ease-in-out;
+}
+
+
+@keyframes pulse {
+0% { filter: brightness(0.8); }
+50% { filter: brightness(1.4); }
+100% { filter: brightness(0.8); }
+}
